@@ -1,0 +1,25 @@
+package first_project
+
+fun main() {
+    val a = 202
+    val b = 118
+    val c = 2250
+    val d = 1680
+    val e = 1075
+    val f = 80
+    val x = a+b+c+d+e+f
+    println("Earned amount:")
+    println("Bubblegum: $$a")
+    println("Toffee: $$b")
+    println("Ice cream: $$c")
+    println("Milk chocolate: $$d")
+    println("Doughnut: $$e")
+    println("Pancake: $$f")
+    println("")
+    println("Income: $$x")
+    println("Staff expenses: ")
+    val staff = readln().toInt()
+    println("Other expenses: ")
+    val other = readln().toInt()
+    println("Net income:${x - staff - other}")
+}
